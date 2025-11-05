@@ -17,9 +17,7 @@ It showcases complex **JavaScript/Front-End Logic** and a **Layered Security Arc
 ##  How to View the Demo
 
 Since this is a single HTML file, you can run the entire demo instantly without installing any dependencies.
-
-1.  **Download/Clone:** Clone or download this repository to your local machine.
-2.  **Open the File:** Locate the `index.html` file and open it directly in any modern web browser (e.g., Chrome, Firefox).
+**https://nicola-empower.github.io/dana-demo/**
 
 ### Testing the Security Feature
 
