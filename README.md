@@ -2,6 +2,8 @@
 
 This project is a high-fidelity front-end demonstration of a sensitive digital tool designed to help victims of abuse securely document incidents while maintaining plausible deniability.
 
+<img width="2853" height="1431" alt="image" src="https://github.com/user-attachments/assets/9e936424-b607-49b2-ae89-228ec3054298" />
+
 It showcases complex **JavaScript/Front-End Logic** and a **Layered Security Architecture**.
 
 ##  Key Features & Skills Showcased
